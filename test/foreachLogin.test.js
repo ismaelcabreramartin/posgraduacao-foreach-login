@@ -5,6 +5,8 @@
  */
 
 import {validarLogin} from '../src/foreachLogin.js';
+import {validarLogin01} from '../src/foreachLogin.js';
+import {validarLogin02} from '../src/foreachLogin.js';
 import assert from 'node:assert';
 
 describe('Testando Funções de Gestão de Login', function() {
